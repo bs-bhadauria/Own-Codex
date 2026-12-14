@@ -1,0 +1,19 @@
+# Virtual environments & Python caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & local runtime artifacts
+.env
+agent.log
+generated.py
+memory.json
+evals/results.json
+
+# Generated projects & Node artifacts
+node_modules/
+build/
+dist/
